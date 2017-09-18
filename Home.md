@@ -1,4 +1,10 @@
-|               Membro              |           Email           |       GitHub      |
+***
+
+# Mede Mais
+
+# Equipe
+
+|               Nome              |           Email           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
 | Iasmin Mendes| mendesiasmin96@gmail.com |[@mendesiasmin](https://github.com/mendesiasmin)|
 |      João Paulo Nunes Soares      |  paulonsoares18@gmail.com |[@joaopaulonsoares](https://github.com/joaopaulonsoares)|
