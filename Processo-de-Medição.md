@@ -34,14 +34,14 @@ A equipe de medição nesta atividade precisará construir o plano de análise q
 **Planejar medições:**<br>
 A equipe de medição nesta atividade precisará construir o plano de medição que será utilizado na próxima fase do projeto que será a coleta de dados.
 
-###Coleta de Dados
+### Coleta de Dados
 **Coletar Dados:**<br> 
 A equipe de medição nesta atividade utilizará o plano de medição que foi confeccionado na atividade anterior para seguir o que foi planejado e coletar os dados necessários para o processo.
 
 **Analisar Dados:**<br>
 Está atividade se inicia após os dados serem coletados, está atividade consiste na equipe de medição analisar os dados coletados das medições e verificar o que foi medido está condizente com o que era esperado.
 
-###Interpretação e Avaliação
+### Interpretação e Avaliação
 **Interpretar os dados obtidos:**<br>
  A finalidade desta atividade é a interpretação e conclusão sobre os resultados da análise. A equipe de medição deve interpretar o que os dados estão dizendo e de acordo com o conhecimento adquirido durante a disciplina trazer conclusões críticas sobre eles.
 
