@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/09/2017|0.1|||
+|16/09/2017|0.1|Objetivos de Medição | Ronyell Henrique|
 
 # Objetivos de Medição
 
@@ -9,55 +9,54 @@
 <table>
 <tr>
   <th>Analisar</th>
-  <td>*Define o que pode ser analisado*</td>
+  <td>__Define o que pode ser analisado__</td>
 </tr>
 <tr>
   <th>Para o propósito de </th>
-  <td>*Indica o porquê ocorrerá a análise*</td>
+  <td>__Indica o porquê ocorrerá a análise__</td>
 </tr>
 <tr>
   <th>Com respeito </th>
-  <td>*Delimita qual propriedade será analisada*</td>
+  <td>__Delimita qual propriedade será analisada__</td>
 </tr>
 <tr>
   <th>Sob o ponto de vista de</th>
-  <td>*Estabelece quem usará os dados coletados*</td>
+  <td>__Estabelece quem usará os dados coletados__</td>
 </tr>
 <tr>
   <th>No contexto</th>
-  <td>*Determina qual o contexto a análise acontece*</td>
+  <td>__Determina qual o contexto a análise acontece__</td>
 </tr>
 </table>
 
 
-## Objetivo 01 - Equipe do Projeto Receituário Médico (GPP/MDS)
+### Objetivo 01 - Equipe do Projeto Receituário Médico (GPP/MDS)
+---
 <table>
 <tr>
   <th>Analisar</th>
-  <td></td>
+  <td>Equipe do Projeto Receituário Médico (GPP/MDS)</td>
 </tr>
 <tr>
   <th>Para o propósito de </th>
-  <td></td>
+  <td>Melhorar</td>
 </tr>
 <tr>
   <th>Com respeito </th>
-  <td></td>
+  <td>Produtividade da Equipe</td>
 </tr>
 <tr>
   <th>Sob o ponto de vista de</th>
-  <td></td>
+  <td>Gerentes de Projeto</td>
 </tr>
 <tr>
   <th>No contexto</th>
-  <td></td>
+  <td>Projeto Receituário Médico (GPP/MDS)</td>
 </tr>
 </table>
 
+### Objetivo 02 - Código Fonte
 ---
-
-## Objetivo 02 - Código Fonte
-
 <table>
 <tr>
   <th>Analisar</th>
