@@ -7,13 +7,13 @@
 ----
 **Introdução**
 
-[Contexto da Organização]()
+* [Contexto da Organização]()
 
-[Formulação do Problema]()
+* [Formulação do Problema]()
 
-[Objetivos da Organização]()
+* [Objetivos da Organização]()
 
-[Objetivos do Projeto]()
+* [Objetivos do Projeto]()
 
 
 ----
