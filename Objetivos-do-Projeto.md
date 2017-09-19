@@ -2,8 +2,9 @@
 |:----:|:------:|:---------:|:-----:|
 |19/09/2017|0.1|Adição da estrutura do documento|Miguel Pimentel|
 |19/09/2017|0.2|Adicionado Objetivos|Luis Gustavo|
+|19/09/2017|0.3|Corrigido título|Luis Gustavo|
 
-# 1.4 Objetivos
+# Objetivos
 
 ## Objetivo Geral
 * Auxiliar a equipe composta por membros de GPP e MDS a obter bons resultados nas disciplinas em relação ao desenvolvimento do projeto Receituário Médico.
