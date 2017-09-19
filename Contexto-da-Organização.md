@@ -29,5 +29,3 @@ Com o objetivo de determinar a qualidade de diferentes aspectos do projeto proje
 
 ## Referências
 
-Este projeto tem como finalidade  desenvolver “um sistema direcionado para os profissionais de saúde que é idealizado pelo médico Getúlio de Morato Filho com o objetivo de tornar a prescrição médica mais rápida e fácil”.
-
