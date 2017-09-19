@@ -2,7 +2,7 @@
 
 # Mede Mais
 
-O MedeMais tem como objetivo identificar, controlar e propor melhorias no processo de desenvolvimento do Receituário Médico a partir da utilização do Goal Question Metric(GQM)
+O MedeMais tem como objetivo identificar, controlar e propor melhorias no processo de desenvolvimento do Receituário Médico a partir da utilização do Goal Question Metric (GQM)
 
 # Equipe
 
