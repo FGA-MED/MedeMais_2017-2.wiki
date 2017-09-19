@@ -16,11 +16,7 @@ Não obstante, destaca-se a disciplina de Gestão de Projetos e Portfólios (GPP
 
 ## Projeto Receituário Médico
 
-A partir da integração das disciplinas, como já foi descrito, o time composto por integrantes de MDS e GPP:  
-
-tem como objetivo desenvolver a partir das exigências das disciplinas o  projeto Receituário Médico.
-
-Além disso, este projeto tem como finalidade  desenvolver “um sistema direcionado para os profissionais de saúde que é idealizado pelo médico Getúlio de Morato Filho com o objetivo de tornar a prescrição médica mais rápida e fácil”.
+A partir da integração das disciplinas, como já foi descrito, o time tem como objetivo desenvolver a partir das exigências das disciplinas o projeto Receituário Médico. Assim, este projeto tem como finalidade central desenvolver “um sistema direcionado para os profissionais de saúde que é idealizado pelo médico Getúlio de Morato Filho com o objetivo de tornar a prescrição médica mais rápida e fácil”.
 
 
 ## Aspectos de Qualidade Relacionado ao Projeto
