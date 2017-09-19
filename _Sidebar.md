@@ -17,6 +17,8 @@
 
 * [Objetivos do Projeto](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Objetivos-do-Projeto)
 
+* [Justificativa](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Justificativa)
+
 
 ----
 
@@ -40,4 +42,3 @@
 **Cronograma**
 
 * [Cronograma](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Cronograma)
-
