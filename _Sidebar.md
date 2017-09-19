@@ -13,8 +13,6 @@
 
 * [Formulação do Problema](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Formulação-do-Problema)
 
-* [Objetivos da Organização](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Objetivos-da-Organização)
-
 * [Objetivos do Projeto](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Objetivos-do-Projeto)
 
 * [Justificativa](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Justificativa)
