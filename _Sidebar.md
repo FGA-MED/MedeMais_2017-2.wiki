@@ -29,8 +29,8 @@
 **Processo de Medição**
 
 * [GQM](https://github.com/FGA-MED/MedeMais_2017-2/wiki/GQM)
-* [ISO/IEC 15939]
-* [MPS]
+* [ISO/IEC 15939](https://github.com/FGA-MED/MedeMais_2017-2/wiki/ISO-IEC-15939)
+* [MPS](https://github.com/FGA-MED/MedeMais_2017-2/wiki/MPS)
 * [Processo de Medição]
 ----
 **Plano de Medição**
