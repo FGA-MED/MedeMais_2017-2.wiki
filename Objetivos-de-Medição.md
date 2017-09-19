@@ -9,23 +9,23 @@
 <table>
 <tr>
   <th>Analisar</th>
-  <td>_Define o que pode ser analisado_</td>
+  <td><i>Define o que pode ser analisado</td>
 </tr>
 <tr>
   <th>Para o propósito de </th>
-  <td>_Indica o porquê ocorrerá a análise_</td>
+  <td><i>Indica o porquê ocorrerá a análise</i></td>
 </tr>
 <tr>
   <th>Com respeito </th>
-  <td>_Delimita qual propriedade será analisada_</td>
+  <td><i>Delimita qual propriedade será analisada</i></td>
 </tr>
 <tr>
   <th>Sob o ponto de vista de</th>
-  <td>_Estabelece quem usará os dados coletados_</td>
+  <td><i>Estabelece quem usará os dados coletados</i></td>
 </tr>
 <tr>
   <th>No contexto</th>
-  <td>_Determina qual o contexto a análise acontece_</td>
+  <td><i>Determina qual o contexto a análise acontece</i></td>
 </tr>
 </table>
 
