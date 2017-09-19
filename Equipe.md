@@ -7,8 +7,9 @@
 
 ## Time GQM(GQM Team)
 
+No total, são 12 participantes do projeto, sendo 4 integrantes de GPP, 7 de MDS, 1 orientadora. Estes estão identificados na tabela a seguir:
+
 | Nome | Responsabilidade |
- 
 |:----:|:------:|
 |Carla Silva Rocha Aguiar|Orientadora|
 |João Paulo|Membro da equipe de GPP|
