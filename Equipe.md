@@ -7,9 +7,9 @@
 
 
 
-## Time GQM (GQM Team)
+## Equipe
 
-No total, são 12 participantes do projeto, sendo 4 integrantes de GPP, 7 de MDS, 1 orientadora. Estes estão identificados na tabela a seguir:
+No total, são 12 participantes do projeto, sendo 4 integrantes de GPP, 7 de MDS, e 1 orientadora. Estes estão identificados na tabela a seguir:
 
 
 
