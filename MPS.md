@@ -20,3 +20,6 @@ Os resultados esperados para o processo de medição do MPS-BR são:
 * MED 6. Os dados e os resultados das análises são armazenados; 
 
 * MED 7. Os dados e os resultados das análises são comunicados aos interessados e são utilizados para apoiar decisões.
+
+# Referência
+[Link para o guia MPS-BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2016.pdf)
