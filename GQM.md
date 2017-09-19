@@ -12,3 +12,7 @@ A abordagem GQM é sistemática e orientada a metas, quando aplicada no contexto
 
 * **Nível quantitativo:**<br>
 Após as perguntas serem elaboradas e o problema ser melhor compreendido, vem a parte de responder essas perguntas com dados mensuráveis, ou seja, é quando as medidas a serem realizadas são identificadas e quais métricas que deverão ser coletadas.
+
+# Referência
+Victor R. Basili - Goal Question Metric Paradigm.
+Victor R. Basili, Mikael Lindvall, Myrna Regardie, and Carolyn Seaman - Linking Software Development and Business Strategy through Measurement
