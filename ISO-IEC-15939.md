@@ -13,3 +13,6 @@ O processo da ISO/IEC 15939 define quatro principais atividades que devem ocorre
 3. Executar o processo de medição, objetiva aplicar o planejamento realizado nas etapas anteriores, coletando dados e integrando os processos necessários;
 
 4. Avaliar o processo de medição, etapa existente com o objetivo em avaliar os dados obtidos e identificar potenciais melhorias a serem aplicadas. Consiste também em avaliar o processo executado validando sua real aplicabilidade.
+
+# Referências
+[Link para ISO/IEC 15939](https://www.iso.org/obp/ui/#!iso:std:44344:en)
