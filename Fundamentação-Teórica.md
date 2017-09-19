@@ -6,7 +6,11 @@
 
 [3. Conceitos GQM](#3-conceitos-gqm)
 
-[4. Referências](#4-referências)   
+[4. ISO IEC 15939](#4-iso-iec-15939)
+
+[5. MPS-BR](#5-mps-br)   
+
+[6. Referências](#6-referências)   
 
 ---
 
@@ -62,7 +66,57 @@
 
 <p align = "justify">Outro ponto importante de se ressaltar sobre a abordagem GQM, é que nessa abordagem as métricas são definidas sob duas diferentes perspectivas: sob a definição de membros do time do projeto usando técnicas GQM e definição de métricas baseada em modelos do processo e produtos de software.
 
-## 4. Referências
+## 4. ISO IEC 15939
+
+### 4.1. Definição
+
+<p align = "justify">ISO/IEC 15939 criado pela International Organization for Standardization, é um padrão internacional que define um processo de medição aplicável na área de engenharia e gerenciamento de sistemas de software. Este padrão traz como referência processos que são utilizados no mercado de trabalho por projetos reais de grande porte e apresentam bons resultados.
+
+<p align = "justify">O interessante deste padrão é a definição de quais métricas são interessantes serem aplicadas e quais os resultados válidos para um bom andamento dos processos. Serve como uma base para se comparar os resultados coletados e não apenas possuir uma grande quantidade de dados eu muitas das vezes fica subjetividade do que é bom ou ruim e possibilita forma de comparações mais claras.
+
+### 4.2. Atividades principais
+
+<p align = "justify">O processo da ISO/IEC 15939 define quatro principais atividades que devem ocorrer no processo de medição de software, são elas:
+
+1. <p align = "justify">Estabelecer e manter compromisso com o processo de medição, com enfoque em definir as necessidades iniciais do processo e os recursos que serão utilizados;
+
+2. <p align = "justify">Planejar o processo de medição, etapa onde se realiza todo o planejamento necessário visando um bom andamento do processo de medição;
+
+3. <p align = "justify">Executar o processo de medição, objetiva aplicar o planejamento realizado nas etapas anteriores, coletando dados e integrando os processos necessários;
+
+4. <p align = "justify">Avaliar o processo de medição, etapa existente com o objetivo em avaliar os dados obtidos e identificar potenciais melhorias a serem aplicadas. Consiste também em avaliar o processo executado validando sua real aplicabilidade.
+
+### 4.3. Referências
+
+  * [Link para ISO/IEC 15939](https://www.iso.org/obp/ui/#!iso:std:44344:en)
+
+## 5. MPS-BR
+
+### 5.1. Definição
+
+<p align = "justify">O MPS-BR é um projeto idealizado em 2003 pela Associação para Promoção da Excelência do Software Brasileiro (SOFTEX) que classifica em níveis a maturidade dos processos das empresas de software. O projeto tem apoio de frentes governamentais como  Ministério da Ciência, Tecnologia e Inovação(MCTI), órgãos gerenciadores de empresas como o SEBRAE também apoiam a iniciativa do MPS-BR (SOFTEX, 2016).
+
+<p align = "justify">O MPS.BR(Melhoria do Processo de Software Brasileiro) tem como uma das principais metas definir e melhorar o modelo de processo de software e serviços, aumentando a competitividade das organizações por processos mais definidos. Sendo as empresas médias e micro empresas (mPME) as que o MPS-BR tentam auxiliar. O MPS-BR faz questão de ser compatível com o CMMI(Capability Maturity Model - Integration), que é o modelo de maturidade internacional (SOFTEX, 2016).
+
+<p align = "justify">O processo de medição está descrito no nível “F - Gerenciado” de maturidade do MPS-Br. Ele tem o propósito de coletar, armazenar, analisar e relatar os dados relativos aos produtos desenvolvidos e aos processos implementados na organização e em seus projetos, de forma a apoiar os objetivos organizacionais (SOFTEX, 2016).
+
+<p align = "justify">Os resultados esperados para o processo de medição do MPS-BR são:
+
+* <p align = "justify">MED 1. Objetivos de medição são estabelecidos e mantidos a partir dos objetivos de negócio da organização e das necessidades de informação de processos técnicos e gerenciais; 
+
+* <p align = "justify">MED 2. Um conjunto adequado de medidas, orientado pelos objetivos de medição, é identificado e definido, priorizado, documentado, revisado e, quando pertinente, atualizado; 
+
+* <p align = "justify">MED 3. Os procedimentos para a coleta e o armazenamento de medidas são especificados; 
+
+* <p align = "justify">MED 4. Os procedimentos para a análise das medidas são especificados; 
+
+* <p align = "justify">MED 5. Os dados requeridos são coletados e analisados; 
+
+* <p align = "justify">MED 6. Os dados e os resultados das análises são armazenados; 
+
+* <p align = "justify">MED 7. Os dados e os resultados das análises são comunicados aos interessados e são utilizados para apoiar decisões.
+
+## 6. Referências
 
 >BASILI, Vitor R., CALDIERA, Gianluigi. Goal Question Metric Paradigm​.
 
@@ -76,3 +130,5 @@ Development Series, 2015.
 
 > SOLINGEN, Rini; BERGHOUT, Egon. The Goal/Question/Metric: A Practical Guide for
 Quality Improvement and Software Development. ​McGraw-Hill, 1999.
+
+>Softex.MPS-BR Guia Geral de Software.Disponível em : http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2016.pdf. Acesso em 18/09/2017
