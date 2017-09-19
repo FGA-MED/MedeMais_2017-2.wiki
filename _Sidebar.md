@@ -37,4 +37,6 @@
 ----
 **Cronograma**
 
+* [Cronograma](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Cronograma)
+
 
