@@ -9,6 +9,8 @@
 
 * [Contexto da Organização](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Contexto-da-Organização)
 
+* [Equipe](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Equipe)
+
 * [Formulação do Problema](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Formulação-do-Problema)
 
 * [Objetivos da Organização](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Objetivos-da-Organização)
@@ -38,5 +40,4 @@
 **Cronograma**
 
 * [Cronograma](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Cronograma)
-
 
