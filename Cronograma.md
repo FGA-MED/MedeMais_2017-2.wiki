@@ -12,7 +12,7 @@ A partir das etapas de Planejamento, Definição, Coleta de Dados e Interpretaç
 
 ### Planejamento
 
-| Atividade  | Duração (dias) | Início | Fim | Percentual | Responsáveis |
+| Atividade  | Duração (dias) | Início | Fim | Percentual (%) | Responsáveis |
 |:----:|:------:|:---------:|:-----:|:-----:|:-----:|
 |Entender  o Contexto|1|26/08|27/08||Equipe|
 |Identificar  as Necessidades|1|27/08|28/08||Equipe|
@@ -22,7 +22,7 @@ A partir das etapas de Planejamento, Definição, Coleta de Dados e Interpretaç
 
 ### Definição
 
-| Atividade  | Duração (dias) | Início | Fim | Percentual | Responsáveis |
+| Atividade  | Duração (dias) | Início | Fim | Percentual (%) | Responsáveis |
 |:----:|:------:|:---------:|:-----:|:-----:|:-----:|
 |Definir Formas de Avaliação|5|04/09|09/09||Equipe|
 |Planejar Análise|2|09/09|11/09||Equipe|
@@ -31,7 +31,7 @@ A partir das etapas de Planejamento, Definição, Coleta de Dados e Interpretaç
 
 ### Coleta de Dados
 
-| Atividade  | Duração (dias) | Início | Fim | Percentual | Responsáveis |
+| Atividade  | Duração (dias) | Início | Fim | Percentual (%) | Responsáveis |
 |:----:|:------:|:---------:|:-----:|:-----:|:-----:|
 |Coletar Dados|14|13/09|27/09||Equipe|
 |Analisar os Dados|5|27/09|02/10||Equipe|
@@ -39,7 +39,7 @@ A partir das etapas de Planejamento, Definição, Coleta de Dados e Interpretaç
 
 ### Interpretação e Avaliação
 
-| Atividade  | Duração (dias) | Início | Fim | Percentual | Responsáveis |
+| Atividade  | Duração (dias) | Início | Fim | Percentual (%) | Responsáveis |
 |:----:|:------:|:---------:|:-----:|:-----:|:-----:|
 |Interpretar dados obtidos|3|02/10|05/10||Equipe|
 |Entregar Análise dos Dados|1|05/10|06/10||Equipe|
