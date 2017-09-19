@@ -33,6 +33,7 @@
 ----
 **Plano de Medição**
 
+* [Objetivos de Medição](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Objetivos-de-Medição)
 
 ----
 **Ferramentas**
