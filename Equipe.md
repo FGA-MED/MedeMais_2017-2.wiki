@@ -5,9 +5,13 @@
 |19/09/2017|0.1|Adição da estrutura do documento|Miguel Pimentel|
 |19/09/2017|0.2|Adicionado da equipe|Miguel Pimentel|
 
-## Time GQM(GQM Team)
+
+
+## Time GQM (GQM Team)
 
 No total, são 12 participantes do projeto, sendo 4 integrantes de GPP, 7 de MDS, 1 orientadora. Estes estão identificados na tabela a seguir:
+
+
 
 | Nome | Responsabilidade |
 |:----:|:------:|
