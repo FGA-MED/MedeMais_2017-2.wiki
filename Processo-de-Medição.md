@@ -65,7 +65,10 @@ A equipe de medição nesta atividade precisará construir o plano de medição 
 A equipe de medição nesta atividade utilizará o plano de medição que foi confeccionado na atividade anterior para seguir o que foi planejado e coletar os dados necessários para o processo.
 
 **Analisar Dados:**<br>
-Está atividade se inicia após os dados serem coletados, está atividade consiste na equipe de medição analisar os dados coletados das medições e verificar o que foi medido está condizente com o que era esperado.
+Este subprocesso se inicia após os dados serem coletados, consiste na analise dos dados por parte da equipe de medição e verificação dos mesmos. Este subprocesso contém três atividades sendo elas:
+* **Observar os dados: ** A equipe de medição nesta atividade deve observar o que foi coletado para obter uma primeira visão do que foi coletado.
+* **Observar os indicadores: ** Esta atividade a equipe de medição deve observar os dados coletados e compara-los com os indicadores de métricas estabelecidos pelo grupo.
+* **Classificar os dados: ** Esta atividade a equipe de medição deve relacionar os dados obtidos com os indicadores visando auxiliar a próxima atividade que é interpretar o que esses relacionamentos representam.
 
 ### Interpretação e Avaliação
 **Interpretar os dados obtidos:**<br>
