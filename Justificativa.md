@@ -1,3 +1,4 @@
+## Histórico de Versões
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |19/09/2017|0.1|Adição da estrutura do documento|Luis Gustavo|
@@ -10,4 +11,3 @@
 
 <p>Para esse projeto, será aplicado a abordagem GQM em questões de análise e medição de aspectos da equipe responsável pelo projeto Receituário Médico e do desenvolvimento do projeto para que a equipe consiga compreender as variáveis que influenciam o desenvolvimento do projeto e consigam controlar e melhorá-las, a fim de que tenham êxito nas disciplinas GPP e MDS.
 </p>
-
