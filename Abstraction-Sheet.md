@@ -149,3 +149,87 @@ Projeto Receituário Médico (GPP/MDS)
 
 
 
+## Objetivo 02 (Código Fonte)
+
+<table>
+
+<tr>
+  <td colspan="2">
+  <b>Objeto</b><br>
+ Código Fonte
+</td>
+  <td>
+  <b>Propósito</b><br>
+Melhorar
+</td>
+  <td>
+    <b>Foco de Qualidade</b><br>
+    Qualidade do <i>Software</i>
+</td>
+  <td>
+   <b>Ponto de Vista </b><br>
+Gerentes de Projeto
+</td>
+  <td>
+<b>Ambiente</b><br>
+Projeto Receituário Médico (GPP/MDS)
+</td>
+</tr>
+
+<tr>
+  <td colspan="3">
+  <b>Fatores de Qualidade </b>
+</td>
+  <td colspan="3">
+  <b> Fatores de Variação </b>
+  </td>
+</tr>
+
+<tr>
+  <td colspan="3">
+<ol>
+<li>Porcentagem de Cobertura de Testes</li>
+<li>Complexidade Ciclomática por Método (CC)</li>
+<li>Duplicação de código</li>
+
+<ol>
+</td>
+  <td colspan="3">
+<ol>
+<li>Experiência com a tecnologia</li>
+<li>Padronização de código</li>
+<li>Complexidade do Software</li>
+<li>Dificuldade com testes</li>
+
+</ol>
+</td>
+</tr>
+
+<tr>
+  <td colspan="3">
+  <b>Hipóteses de BaseLine </b>
+</td>
+  <td colspan="3">
+  <b> Impacto na Hipótese de BaseLine  </b>
+  </td>
+</tr>
+
+<tr>
+  <td colspan="3">
+<ol>
+<li>30% <= Cobertura de Testes < 50%</li>
+<li>CC < 4</li>
+<li>Duplicação de código em nível regular</li>
+
+</ol>
+</td>
+  <td colspan="3">
+<ol>
+<li>Código com nível de testes aceitável para a entrega</li>
+<li>Fator de complexidade CC relativamente bom.</li>
+<li>Necessidade de retrabalho</li>
+
+</ol>
+</td>
+</tr>
+</table>
