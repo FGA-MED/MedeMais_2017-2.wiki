@@ -1,3 +1,10 @@
+## Histórico de Versões 
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/09/2017|0.1|Adição da estrutura do documento|João Paulo|
+|19/09/2017|0.2|Adição do documento|João Paulo|
+
 # Índice
 
 [1. Introdução](#1-introdução)  
