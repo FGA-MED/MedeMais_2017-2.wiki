@@ -1,3 +1,5 @@
+### Histórico de Versões 
+
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |19/09/2017|0.1| Ferramentas para as métricas de equipe e Cobertura de Código | Iasmin Mendes |
