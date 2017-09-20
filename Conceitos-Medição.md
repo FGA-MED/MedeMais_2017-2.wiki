@@ -51,3 +51,6 @@ Development Series, 2015.
 > SOLINGEN, Rini; BERGHOUT, Egon. The Goal/Question/Metric: A Practical Guide for
 Quality Improvement and Software Development. ​McGraw-Hill, 1999.
 
+> [Roc94] Roche. J. M, “Software Metrics and Measurement Principles”, Software Engineering Notes, ACM, vol. 19, no. 1, January 1994, pp 76-85.
+
+
