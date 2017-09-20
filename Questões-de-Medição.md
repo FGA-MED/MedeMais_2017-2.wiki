@@ -1,5 +1,10 @@
+## Histórico de Versões 
 
-## Questões de Medição
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/09/2017|0.1|Adição da estrutura do documento|Ronyell Henrique|
+|19/09/2017|0.2|Adição do documento|Ronyell Henrique|
+
 
 ### **Questões Objetivo 01 (Equipe do Projeto Receituário Médico (GPP/MDS))**
 
