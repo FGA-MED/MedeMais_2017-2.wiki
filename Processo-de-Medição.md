@@ -31,7 +31,7 @@ Foi utilizada a ISO/IEC 15939 como base para construção do processo de mediç�
 [Ampliar imagem](https://raw.githubusercontent.com/wiki/FGA-MED/MedeMais_2017-2/Images/process/analisarDados.png)
 
 
-# 2 Detalhamento das atividades
+# Detalhamento das atividades
 ### Definição
 **Entender o contexto:**<br>
 É a atividade onde a equipe de medição utiliza-se do documento de visão e de conversas com a equipe de GPP/MDS para entender melhor o contexto da equipe, entender um pouco mais sobre a visão da equipe e como melhor será implementado a medição no contexto do projeto.
