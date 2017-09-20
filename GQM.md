@@ -2,27 +2,31 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/09/2017|0.1|Adição da estrutura do documento|Thiago Nogueira|
-|19/09/2017|0.2|Adição do documento|Thiago Nogueira|
+|19/09/2017|0.1| Adicionando sobre GQM |João Paulo Nunes Soares|
 
+# GQM
 
-# Definição
+Para resolver esse problema os pesquisadores desenvolveram abordagens orientadas para o objetivo - assim chamadas porque use metas, objetivos, estratégias ou outros mecanismos para guiar a escolha dos dados a serem coletados e sistematicamente analisado.Entre essas abordagens, temos a abordagem GQM(Goal Question Metric).
 
-_Goal Question Metric_, mais conhecido por sua sigla GQM teve seu primeiro uso na década de 80 pelo Dr. Victor Basili e sua equipe de trabalho em um laboratório de Engenharia de Software da NASA. O grupo de pesquisadores notaram os bons resultados obtidos utilizando esta abordagem decidiram refina-la, foi então na década de 90 que a abordagem GQM que é utilizada hoje nos processo de medição de software foi construída.
+A abordagem GQM provê um método para uma organização ou projeto para definir objetivos de medição em diferentes níveis, refinar esses objetivos em especificações dos dados a serem coletados , e analisar e interpretar os resultados sob o ponto de vista dos objetivos iniciais[BASILI].O GQM também segue um modelo top-down, ou seja, parte de conceitos mais abrangentes até que os conceitos mais específicos sejam explorados, no caso do desenvolvimento de software as métricas.
 
-A abordagem GQM é sistemática e orientada a metas, quando aplicada no contexto de desenvolvimento de software gera um processo bem mapeado para medição e análise. A abordagem GQM possui dois fluxos principais, sendo eles o de definição que consiste em um fluxo _top-down_(de cima para baixo) e quando o fluxo de definição é concluída deve-se fazer o fluxo de análise e interpretação que é um fluxo _bottom-up_(de baixo para cima). O processo de GQM é compreendido em 3 níveis segundo Basili, sendo eles:
+Para apoiar o planejamento de medição, a abordagem GQM define três níveis : nível conceitual, nível operacional e nível quantitativo.
 
-* **Nível conceitual:**<br>
+ * Nível conceitual (GOAL): Compreende o nível em que o objeto alvo da medição é identificado. Pode ser um processo, um produto ou um recurso.Segue três eixos principais: a situação, o ponto de vista e o objeto.
+ * Nível operacional (QUESTION): Nessa etapa, são realizadas perguntas que aproximem do contexto do objeto envolvido, que o caracterizem. Depende do ponto de vista identificado para o problema em questão.
+ * Nível quantitativo (METRIC): Após as perguntas serem elaboradas e o problema ser melhor compreendido, é possível identificar as medidas a serem realizadas e métricas que deverão ser coletadas.
 
-É o nível inicial na definição, o objeto alvo da medição é identificado. Pode ser um processo, um produto ou um recurso. Segue três eixos principais: a situação, o ponto de vista e o objeto.
+O processo de aplicação do método GQM pode ser caracterizado nas quatro fases seguintes, Van Solingen, Rini; Egon Berghout (1999):
 
-* **Nível operacional:**<br> 
+ * Fase de Planejamento: Fase em que um projeto para aplicação da medição é escolhido, definido, caracterizado e planejado, resultando em um plano de projeto.
+ * Fase de Definição:  O planejamento de medição é definido (Objetivos, questões,métricas e hipóteses) e documentado.
+ * Fase de Coleta de Dados: Os dados são coletados de acordo com o planejamento, gerando um conjunto de dados medidos.
+ * Fase de Interpretação: Os dados coletados são processados em respeito às métricas definidas, gerando o resultados da medição. Esses resultados, provêm respostas para as questões definidas, o que depois pode ser usado para verificar se os objetivos foram alcançados.
 
-É o nível onde são realizadas perguntas que almejam alcançar respostas que atendam os objetivos da fase anterior. Depende do ponto de vista identificado para o problema em questão
+Outro ponto importante de se ressaltar sobre a abordagem GQM, é que nessa abordagem as métricas são definidas sob duas diferentes perspectivas: sob a definição de membros do time do projeto usando técnicas GQM e definição de métricas baseada em modelos do processo e produtos de software.
 
-* **Nível quantitativo:**<br>
+A imagem a seguir demonstra o funcionamento do GQM nos diferentes níveis:
 
-Após as perguntas serem elaboradas e o problema ser melhor compreendido, vem a parte de responder essas perguntas com dados mensuráveis, ou seja, é quando as medidas a serem realizadas são identificadas e quais métricas que deverão ser coletadas.
 
 # Referências
 
