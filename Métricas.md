@@ -129,14 +129,10 @@ Métrica 02 - Complexidade ciclomática (_Cyclomatic Complexity_)
 
 REFERÊNCIAS
 
-[77] [https://www.unimep.br/phpg/bibdig/pdfs/2006/UMDUFNGFPULJ.pdf](https://www.unimep.br/phpg/bibdig/pdfs/2006/UMDUFNGFPULJ.pdf)
+> SARAIVA, A. V. Utilização da abordagem Goal-Question-Metrics (GQM) na elaboração e execução de planos de avaliação de usabilidade de software: Um estudo empírico sobre software agropecuário. 2006. 110 p. Dissertação (Mestrado em Ciência da Computação) – Faculdade de Ciências Exatas e da Natureza, Universidade Metodista de Piracicaba, São Paulo. Páginas 21 - 25.
 
-[78] A Process Model for GQM-Based Measurement
+> Gresse von Wangenheim, Christiane & Hoisl, Barbara & Rombach, Dieter. A Process Model for GQM-Based Measurement. 1995 p 229
 
-[79] [http://www.teses.usp.br/teses/disponiveis/45/45134/tde-25092013-142158/pt-br.php](http://www.teses.usp.br/teses/disponiveis/45/45134/tde-25092013-142158/pt-br.php)
+> [https://msdn.microsoft.com/pt-br/library/ff731588.aspx](https://msdn.microsoft.com/pt-br/library/ff731588.aspx)
 
-[80] [https://www.treinaweb.com.br/blog/complexidade-ciclomatica-analise-estatica-e-refatoracao/](https://www.treinaweb.com.br/blog/complexidade-ciclomatica-analise-estatica-e-refatoracao/)
-
-[81] [https://msdn.microsoft.com/pt-br/library/ff731588.aspx](https://msdn.microsoft.com/pt-br/library/ff731588.aspx)
-
-[89] [https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
+> [https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
