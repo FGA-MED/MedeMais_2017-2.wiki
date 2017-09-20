@@ -1,3 +1,11 @@
+## Histórico de Versões 
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/09/2017|0.1|Adição da estrutura do documento|Thiago Nogueira|
+|19/09/2017|0.2|Adição do documento|Thiago Nogueira|
+
+
 # Definição
 
 _Goal Question Metric_, mais conhecido por sua sigla GQM teve seu primeiro uso na década de 80 pelo Dr. Victor Basili e sua equipe de trabalho em um laboratório de Engenharia de Software da NASA. O grupo de pesquisadores notaram os bons resultados obtidos utilizando esta abordagem decidiram refina-la, foi então na década de 90 que a abordagem GQM que é utilizada hoje nos processo de medição de software foi construída.
