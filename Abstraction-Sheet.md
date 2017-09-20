@@ -62,3 +62,90 @@
   <td colspan="3"><i>Determina como os fatores de variação influenciam o foco de qualidade.</i></td>
 </tr>
 </table>
+
+## Objetivo 01 (Equipe do Projeto Receituário Médico (GPP/MDS))
+
+<table>
+
+<tr>
+  <td colspan="2">
+  <b>Objeto</b><br>
+  Equipe do Projeto Receituário Médico (GPP/MDS)
+</td>
+  <td>
+  <b>Propósito</b><br>
+Melhorar
+</td>
+  <td>
+    <b>Foco de Qualidade</b><br>
+    Produtividade da Equipe
+</td>
+  <td>
+   <b>Ponto de Vista </b><br>
+Gerentes de Projeto
+</td>
+  <td>
+<b>Ambiente</b><br>
+Projeto Receituário Médico (GPP/MDS)
+</td>
+</tr>
+
+<tr>
+  <td colspan="3">
+  <b>Fatores de Qualidade </b>
+</td>
+  <td colspan="3">
+  <b> Fatores de Variação </b>
+  </td>
+</tr>
+
+<tr>
+  <td colspan="3">
+<ol>
+<li>Produtividade da equipe durante uma iteração</li>
+<li>Rendimento médio da equipe por iteração</li>
+<li>Conhecimento individual declarado das tecnologia</li>
+
+<ol>
+</td>
+  <td colspan="3">
+<ol>
+<li>Fatores pessoais</li>
+<li>Problemas no planejamento e organização</li>
+<li>Sobrecarga em outras disciplinas</li>
+
+</ol>
+</td>
+</tr>
+
+<tr>
+  <td colspan="3">
+  <b>Hipóteses de BaseLine </b>
+</td>
+  <td colspan="3">
+  <b> Impacto na Hipótese de BaseLine  </b>
+  </td>
+</tr>
+
+<tr>
+  <td colspan="3">
+<ol>
+<li>Não seja constante</li>
+<li>Esteja em torno de 18 pontos de função</li>
+<li>Conhecimento esteja heterogêneo</li>
+
+</ol>
+</td>
+  <td colspan="3">
+<ol>
+<li>Excesso de trabalho em um curto período de tempo ocasionando um trabalho mais propenso a falhas</li>
+<li>Atraso da entrega das funcionalidades planejadas</li>
+<li>Sobrecarga de determinados membros</li>
+
+</ol>
+</td>
+</tr>
+</table>
+
+
+
