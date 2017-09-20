@@ -32,3 +32,4 @@ A imagem a seguir demonstra o funcionamento do GQM nos diferentes níveis:
 
 > Victor R. Basili - Goal Question Metric Paradigm.<br>
 > Victor R. Basili, Mikael Lindvall, Myrna Regardie, and Carolyn Seaman - Linking Software Development and Business Strategy through Measurement
+> SOLINGEN, Rini; BERGHOUT, Egon. The Goal/Question/Metric: A Practical Guide for Quality Improvement and Software Development. ​McGraw-Hill, 1999.
