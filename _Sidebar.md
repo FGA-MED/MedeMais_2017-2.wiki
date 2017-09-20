@@ -23,12 +23,11 @@
 
 * [Conceitos Medição](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Conceitos-Medição)
 
-* [MPS-BR](https://github.com/FGA-MED/MedeMais_2017-2/wiki/MPS-BR)
-
 * [GQM](https://github.com/FGA-MED/MedeMais_2017-2/wiki/GQM)
 
 * [ISO IEC 15939](https://github.com/FGA-MED/MedeMais_2017-2/wiki/ISO-IEC-15939)
 
+* [MPS-BR](https://github.com/FGA-MED/MedeMais_2017-2/wiki/MPS-BR)
 
 ----
 **Processo de Medição**
