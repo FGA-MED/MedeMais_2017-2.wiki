@@ -39,6 +39,9 @@
 **Plano de Medição**
 
 * [Objetivos de Medição](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Objetivos-de-Medição)
+* [Abstraction Sheet](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Abstraction-Sheet)
+* [Questões de Medição](https://github.com/FGA-MED/MedeMais_2017-2/wiki/Quest%C3%B5es-de-Medi%C3%A7%C3%A3o)
+* [Métricas](https://github.com/FGA-MED/MedeMais_2017-2/wiki/M%C3%A9tricas)
 
 ----
 **Ferramentas**
