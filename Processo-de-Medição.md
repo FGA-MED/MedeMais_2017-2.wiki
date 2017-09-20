@@ -1,3 +1,10 @@
+## Histórico de Versões 
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/09/2017|0.1|Adição da estrutura do documento|Thiago Nogueira|
+|19/09/2017|0.2|Adição do documento|Thiago Nogueira|
+
 # Definição
 
 Foi utilizada a ISO/IEC 15939 como base para construção do processo de medição que será utilizado pelo grupo. A norma ISO/IEC 15939 define que é necessário ter quatro atividades principais e essas foram representadas nas raias do processo mapeado abaixo. As atividades são: 
