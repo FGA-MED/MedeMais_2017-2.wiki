@@ -19,7 +19,7 @@
 
 ### Métrica: Nível de Contribuição
 
-<p align='justfy'>De acordo com o processo definido para medir o Nível de Contribuição, o responsável por esta métrica utilizará um quadro/planilha para registro dos dados coletados, o qual deverá conter na primeira coluna um identificador para cada integrante da equipe de desenvolvimento, em contraponto a primeira linha que conterá o eixo com as referentes sprints da coleta. Seguindo essa relação, cada célula deverá registrar o número de pontos realiazados pelo integrante. A coleta dos pontos deverá ser feita com base no acompanhamento da equipe de desenvolvimento.</p>
+<p align='justfy'>De acordo com o processo definido para medir o Nível de Contribuição, o responsável por esta métrica utilizará um quadro/planilha para registro dos dados coletados, o qual deverá conter na primeira coluna um identificador para cada integrante da equipe de desenvolvimento, em contraponto a primeira linha que conterá o eixo com as referentes sprints da coleta. Seguindo essa relação, cada célula deverá registrar o número de pontos realizados pelo integrante. A coleta dos pontos deverá ser feita com base no acompanhamento da equipe de desenvolvimento.</p>
 
 ### Métrica: Cobertura de Testes
 
