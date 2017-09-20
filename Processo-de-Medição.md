@@ -13,6 +13,24 @@ Foi utilizada a ISO/IEC 15939 como base para construção do processo de mediç�
 3. Executar o processo de medição, está atividade está representada na terceira raia do processo e é definida com o nome de coleta de dados. As atividades compreendida nesta etapa são coletar dados e analisar os dados.
 4. Avaliar o processo de medição, está atividade está representada na quarta raia do processo e é definida com o nome de interpretação e avaliação e possui as atividades de interpretar dados obtidos, entregar análise dos dados aos interessados, propor melhorias e realizar ações de melhoria.
 
+## Processo
+![Processo de Medição](https://raw.githubusercontent.com/wiki/FGA-MED/MedeMais_2017-2/Images/process/medicao.png)
+
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/FGA-MED/MedeMais_2017-2/Images/process/medicao.png)
+
+## Subprocessos
+
+### Plano de GQM
+![Subproceso de GQM](https://raw.githubusercontent.com/wiki/FGA-MED/MedeMais_2017-2/Images/process/planoGQM.png)
+
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/FGA-MED/MedeMais_2017-2/Images/process/planoGQM.png)
+
+### Analisar dados
+![Subproceso de Analisar dados](https://raw.githubusercontent.com/wiki/FGA-MED/MedeMais_2017-2/Images/process/analisarDados.png)
+
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/FGA-MED/MedeMais_2017-2/Images/process/analisarDados.png)
+
+
 # 2 Detalhamento das atividades
 ### Definição
 **Entender o contexto:**<br>
@@ -26,9 +44,10 @@ Utilizando a lista de necessidades que foi levantada na atividade de identificar
 
 **Criar Plano de GQM:**<br>
 Com as necessidades entendidas pela equipe de medição este é um subprocesso que contém três atividades, sendo elas:
-Definir objetivos da medição: Nesta atividade do subprocesso de criar o plano de GQM, a equipe de medição deverá definir os principais objetivos da medição levando em consideração as necessidades levantadas anteriormente.
-Definir perguntas da medição: Nesta segunda atividade do subprocesso de criar plano de GQM, a equipe de medição deverá formular perguntas que suas respostas vão de encontro com os objetivos da medição.
-Definir métricas da medição: A última atividade do subprocesso é a definição das métricas. Nesta atividade a equipe de medição deverá decidir quais métricas serão coletadas para poder responder as perguntas feitas na atividade anterior.
+* **Definir objetivos da medição:** Nesta atividade do subprocesso de criar o plano de GQM, a equipe de medição deverá definir os principais objetivos da medição levando em consideração as necessidades levantadas anteriormente.
+* **Definir perguntas da medição:** Nesta segunda atividade do subprocesso de criar plano de GQM, a equipe de medição deverá formular perguntas que suas respostas vão de encontro com os objetivos da medição.
+* **Definir métricas da medição:** A última atividade do subprocesso é a definição das métricas. Nesta atividade a equipe de medição deverá decidir quais métricas serão coletadas para poder responder as perguntas feitas na atividade anterior.
+
 
 	
 ### Planejamento
