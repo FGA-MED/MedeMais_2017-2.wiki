@@ -1,0 +1,142 @@
+## Métricas
+
+### **Métricas Objetivo 01 (Equipe do Projeto Receituário Médico (GPP/MDS))**
+
+
+ * Métrica 01 _- Burndown_
+
+| **Métrica** | _Burndown_ |
+| --- | --- |
+| **Objetivo de Medição** | Verificar se a equipe está trabalhando continuamente durante a _sprint_. |
+| **Descrição** | O _burndown_ indica a frequência de trabalho da equipe durante a _sprint._ Analisando o _burndown_ é possível rastrear quanto trabalho resta em uma lista de pendências de sprint, entender a rapidez com que a equipe concluiu as tarefas e prever quando a equipe atingirá as metas do sprint. [81] |
+| **Fórmula** | O _burndown_ é um gráfico que em sua base apresenta o tempo da _sprint_ (normalmente dias) e na vertical os pontos planejado para a _sprint._ Existe uma reta representado a quantidade de pontos até o momento. |
+| **Escala** | Racional |
+| **Coleta** | Responsável: Ronyell Henrique <br> Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Utilizar gráfico _burndown_ do próprio github, através do _plugin_ zenhub. |
+| **Análise** | Caso todas as histórias sejam entregues muito **antecipadamente** , isso significa que os integrantes foram subestimados e ou o esforço necessário para cada história foi estimado de forma equivocada.<br> Caso as histórias sejam entregues apenas **ao final** da _sprint_, isso significa que o esforço não foi constante durante a _sprint._ <br>Caso algumas histórias **não** sejam **entregues** até o final da _sprint_, isso significa que a estimativa foi equivocada ou não houve a aplicação dos membros para o término da tarefa.<br>É esperado que as entregas sejam **constantes** , mesmo durante uma _sprint_, portanto quanto mais coeso o gráfico mais corretamente a metodologia está sendo usada. |
+| **Providência** | Se as entregas forem antecipadas se faz necessário o início de uma nova _sprint_ com um melhor planejamento do esforço necessário. Se forem entregues apenas ao final ou não entregues recomenda-se a utilização de uma agenda de pareamento para que a metodologia seja aplicada de forma mais coerente. |
+
+ * Métrica 02 _- Velocity_
+
+| **Métrica** | _Velocity_ |
+| --- | --- |
+| **Objetivo de Medição** | Verificar se a equipe tem um bom desempenho|
+| **Descrição** | O _velocity_ é responsável por definir a quantidade de pontos que uma equipe consegue completar durante uma _sprint._ |
+| **Fórmula** | Dado uma _sprint n_ o _velocity_ da equipe é calculado com base no histórico das _sprints_ passadas logo `velocity=1n−1∑i=0n−1PCSi`<br> Onde PCS representa a quantidade de Pontos Completos na _Sprint._ |
+| **Escala** | Racional |
+| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Verificar a quantidade de pontos entregues ao fim da sprint |
+| **Análise** | O _velocity_ é apenas calculado no término da primeira _sprint,_ dessa forma, o _velocity_ inicial é a pontuação da primeira _sprint._ A partir da primeira iteração é esperado que a equipe mantenha ou aumente o _velocity._ Planejando a _sprint_ considerando o histórico do que já foi feito.<br> **Observações** :<br> Um ponto de função é representado por [A definir com a equipe]A pontuação das histórias é dada pela sequência de fibonacci (1, 2, 3, 5, 8, 13, 21, ...), esta pontuação é estimada utilizando o _planning poker_. |
+| **Providência** | Diminuições abruptas do _velocity_ (-10) são consideradas erros no planejamento da _sprint_ ou erro na pontuação das histórias de usuário. Portanto, um planejamento mais adequado das _sprints_ e a tentativa de maior precisão na pontuação das histórias. |
+
+* Métrica 03 _-_ Quadro de conhecimentos
+
+| **Métrica** | Quadro de conhecimentos |
+| --- | --- |
+| **Objetivo de Medição** | Melhorar o rendimento individual de cada membro da equipe. |
+| **Descrição** | Este quadro é utilizado para poder verificar o conhecimento da equipe. |
+| **Fórmula** | - |
+| **Escala** | Ordinal |
+| **Coleta** | Responsável: João Paulo<br>Periodicidade: Ao fim de cada iteração. |
+| **Procedimento** | Verificar a cada iteração se houve melhora no conhecimento de uma determinada tecnologia ou ferramenta em relação, em relação à iteração anterior. |
+| **Análise** | ​Analisar a confiança de cada membro na utilização das ferramentas e tecnologias presentes no projeto.O conhecimento do membro será de acordo com um dos níveis a seguir: <br>- **Ótimo** : Tenho muita segurança em usar a tecnologia. <br>-  **Bom** : Consigo usar com facilidade na maior parte das vezes. <br>-  **Regular** : Tenho um pouco de dificuldade, mas sei me virar. <br>-  **Ruim** : Tenho dificuldade e preciso de ajuda nisso várias vezes. <br>-  **Péssimo** : Tenho muita dificuldade e sempre preciso de ajuda nisso.|
+| **Providência** | Caso se verifique que o nível de conhecimento dos membros da equipe não está homogêneo em uma determinada ferramenta ou tecnologia, um treinamento sobre o mesmo deverá ser realizado para que o conhecimento seja nivelado. |
+
+ * Métrica 04 _-_ Nível de contribuição
+
+| **Métrica** | Nível de contribuição |
+| --- | --- |
+| **Objetivo de Medição** | Verificar o nível de contribuição de cada membro da equipe de desenvolvimento durante uma iteração sob o ponto de vista dos outros membros. |
+| **Descrição** | O nível de contribuição é responsável por indicar o quanto um membro está contribuindo para o desenvolvimento do projeto. |
+| **Fórmula** | - |
+| **Escala** | Intervalar |
+| **Coleta** | Responsável: Thiago <br>Periodicidade: Ao fim de cada iteração. |
+| **Procedimento** | Verificar a cada iteração a quantidade de pontos atribuídas a cada membro pelos outros membros. |
+| **Análise** | Analisar a contribuição dos membros para o projeto. |
+| **Providência** | Caso se verifique que um membro tenha recebido uma pontuação menor ou igual  20 , deverá se verificar os motivos que levaram a isso e agir de acordo com o planejado pois a baixo deste índice considera-se que o indivíduo se esforçou pouco. |
+
+## Métricas Objetivo 02 (Código Fonte)
+
+* Métrica 01 - Cobertura de Testes do Código
+
+| **Métrica** | Cobertura de Testes do Código |
+| --- | --- |
+| **Objetivo de Medição** | Garantir a qualidade do _software_ e a manutenibilidade do código fonte. |
+| **Descrição** | Determina a porcentagem do código que foi testada. |
+| **Fórmula** | Dado o código fonte, a cobertura do código é dado por: `CoberturadoCódigo=LOCQLCT` <br>Onde LOC é a quantidade de linhas de código (_Lines of Code_) e QLCT é a quantidade de linhas de código testadas. |
+| **Escala** | Racional |
+| **Coleta** | Responsável: Ronyell Henrique<br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte ao _Coveralls_ |
+| **Análise** | O projeto se divide em dois momentos:<br>Release I : onde ao final da release a cobertura deve ser maior ou igual a 30%<br> - [30, 100[ - Completo <br> - [0, 30[ - Incompleto <br>Release II: onde ao final da release a cobertura deve ser maior ou igual a 90%<br> - [90, 100[ - Completo<br> - [0, 90[ - Incompleto |
+| **Providência** | Caso a situação se encontre incompleta o deverá ser feito atividades de refatoração de código para que esse objetivo seja alcançado. No entanto, para o cumprimento desse objetivo é indicado que o código desenvolvido só seja integrado caso o código referente tenha sido testado.   |
+
+Métrica 02 - Complexidade ciclomática (_Cyclomatic Complexity_)
+
+| **Métrica** | Complexidade ciclomática dos métodos(ACCM) |
+| --- | --- |
+| **Objetivo de Medição** | Melhorar a complexidade do código, o tornando mais manutenível. |
+| **Descrição** | Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, calculado a partir da representação em grafo das estruturas de controle. |
+| **Fórmula** | Dado um grafo de fluxo que representa o método: `CC=E−N+2` <br>Onde, CC é a complexidade ciclomática do método, E é o número de arestas e N é o número de nós do grafo. |
+| **Escala** | Racional |
+| **Coleta** | Responsável: Ronyell Henrique <br> Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte a ferramenta Code Climate |
+| **Análise** | |
+| **Providência** | Caso a classe se encontre nas faixas de regular ou Péssimo deve-se refatorar o método, principalmente na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão. |
+
+<table>
+<tr><td><b>Métrica</b> </td><td><b>Complexidade ciclomática dos métodos(ACCM)</b></td>
+<tr><td><b>Objetivo de Medição</b></td><td>Melhorar a complexidade do código, o tornando mais manutenível</td>
+<tr><td><b>Descrição</b> </td><td>Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, calculado a partir da representação em grafo das estruturas de controle.</td>
+<tr><td><b>Fórmula</b> </td><td>Dado um grafo de fluxo que representa o método: `CC = E- N+2`<br>Onde, CC é a complexidade ciclomática do método, E é o número de arestas e N é o número de nós do grafo.
+</td>
+<tr><td><b>Escala</b> </td><td>Racional</td>
+<tr><td><b>Coleta</b> </td><td>Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal)
+</td>
+<tr><td><b>Procedimento</b> </td><td>Submeter código fonte a ferramenta Code Climate</td>
+
+</tr>
+<tr >
+<td><b>Análise</b></td>
+<td >
+<table align="center">
+<tr > <td> Pontuação </td> <td> Classificação </td> <td> Interpretação </td> </tr>
+
+<tr ><td> 1 - 5   </td> <td> A </td> <td> Excelente </td></tr>
+<tr ><td> 6 - 10  </td> <td> B </td> <td> Bom </td></tr>
+<tr ><td> 11 - 20 </td> <td> C </td> <td> Regular </td></tr>
+<tr ><td> 21 - 30 </td> <td> D </td> <td> Ruim </td></tr>
+<tr ><td> 31 - 40 </td> <td> E </td> <td> Muito Ruim </td></tr>
+<tr ><td> 41 - ∞  </td> <td> F </td> <td> Péssimo </td></tr>
+</table>
+</td>
+
+<tr><td><b>Providência</b> </td><td>Caso a classe se encontre nas faixas de regular ou Péssimo deve-se refatorar o método, principalmente na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão.</td>
+</tr>
+</table>
+
+ * Métrica 03 - Duplicação de Código
+
+| **Métrica** | Duplicação de Código |
+| --- | --- |
+| **Objetivo de Medição** | Melhorar o nível de redundância de código em um arquivo e, consequentemente, a possibilidade de reuso do código. |
+| **Descrição** | A duplicação de código é a repetição de uma determinada parte de código. |
+| **Fórmula** | O _code climate_ utiliza árvore sintática abstrata (AST) para definir se o código está ou não duplicado. Ao procurar duplicação, cada nó em cada AST é comparado a qualquer outro nó nos ASTs analisados. Os nós têm a mesma estrutura se eles tiverem o mesmo tipo um do outro, e se todos os seus sub-nós também tiverem a mesma estrutura.[89] |
+| **Escala** | Razão |
+| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte a ferramenta Code Climate |
+| **Análise** | Se MC > 32 - Código Duplicado<br>Se MC <= 32 - Código Não Duplicado |
+| **Providência** | Caso o código esteja duplicado, deve-se refatorar o código fonte seguindo o princípio  _Do not Repeat Yourself_ (DRY). "Todo conhecimento deve ter uma representação única, inequívoca e autêntica dentro de um sistema"[89] |
+
+REFERÊNCIAS
+
+[77] [https://www.unimep.br/phpg/bibdig/pdfs/2006/UMDUFNGFPULJ.pdf](https://www.unimep.br/phpg/bibdig/pdfs/2006/UMDUFNGFPULJ.pdf)
+
+[78] A Process Model for GQM-Based Measurement
+
+[79] [http://www.teses.usp.br/teses/disponiveis/45/45134/tde-25092013-142158/pt-br.php](http://www.teses.usp.br/teses/disponiveis/45/45134/tde-25092013-142158/pt-br.php)
+
+[80] [https://www.treinaweb.com.br/blog/complexidade-ciclomatica-analise-estatica-e-refatoracao/](https://www.treinaweb.com.br/blog/complexidade-ciclomatica-analise-estatica-e-refatoracao/)
+
+[81] [https://msdn.microsoft.com/pt-br/library/ff731588.aspx](https://msdn.microsoft.com/pt-br/library/ff731588.aspx)
+
+[89] [https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
