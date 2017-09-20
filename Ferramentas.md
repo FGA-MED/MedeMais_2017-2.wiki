@@ -7,7 +7,7 @@
 
 # Ferramentas
 
-<p align='justfy'>Esta sessão abordará a descrição das ferramentas que serão aplicadas durante o processo de medição, avaliando diferentes tecnoligias de medição e selecionando a mais indicada para o contexto de análise deste plano. Para tal, categorizou-se as ferramentas relacionando-as a cada métrica.</p>
+<p align='justfy'>Esta sessão abordará a descrição das ferramentas que serão aplicadas durante o processo de medição, avaliando diferentes tecnologias de medição e selecionando a mais indicada para o contexto de análise deste plano. Para tal, categorizou-se as ferramentas relacionando-as a cada métrica.</p>
 
 ### Métricas: Burndown e Velocity
 
