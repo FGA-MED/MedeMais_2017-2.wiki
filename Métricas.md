@@ -78,17 +78,6 @@
 
 Métrica 02 - Complexidade ciclomática (_Cyclomatic Complexity_)
 
-| **Métrica** | Complexidade ciclomática dos métodos(ACCM) |
-| --- | --- |
-| **Objetivo de Medição** | Melhorar a complexidade do código, o tornando mais manutenível. |
-| **Descrição** | Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, calculado a partir da representação em grafo das estruturas de controle. |
-| **Fórmula** | Dado um grafo de fluxo que representa o método: `CC=E−N+2` <br>Onde, CC é a complexidade ciclomática do método, E é o número de arestas e N é o número de nós do grafo. |
-| **Escala** | Racional |
-| **Coleta** | Responsável: Ronyell Henrique <br> Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
-| **Procedimento** | Submeter código fonte a ferramenta Code Climate |
-| **Análise** | |
-| **Providência** | Caso a classe se encontre nas faixas de regular ou Péssimo deve-se refatorar o método, principalmente na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão. |
-
 <table>
 <tr><td><b>Métrica</b> </td><td><b>Complexidade ciclomática dos métodos(ACCM)</b></td>
 <tr><td><b>Objetivo de Medição</b></td><td>Melhorar a complexidade do código, o tornando mais manutenível</td>
