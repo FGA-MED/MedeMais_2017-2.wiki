@@ -159,7 +159,7 @@
 | **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
 | **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
 | **Análise** | <ul> <li> [20, 35[ - Excelente </li> <li>[10, 20[ - Regular </li><li> [0, 10[ - Preocupante (Poucos Comentários)</li> <li> [35, 100] - Preocupante (Muitos Comentários)</li> </ul>  |
-| **Providência** | Caso os a densidade de código esteja em nível preocupante: <ul> <li>Preocupante (Poucos Comentário) - Refatorar o código e definir a aceitação das funcionalidades apenas se o código estiver bem documentado.</li> <li>Preocupante (Muitos Comentários) - Refatorar o código e retirar do código comentários desnecessários.</li></ul>|
+| **Providência** | Caso os a densidade de código esteja em nível preocupante: <ul> <li>Preocupante (Poucos Comentários) - Refatorar o código e definir a aceitação das funcionalidades apenas se o código estiver bem documentado.</li> <li>Preocupante (Muitos Comentários) - Refatorar o código e retirar do código comentários desnecessários.</li></ul>|
 
 
 REFERÊNCIAS
