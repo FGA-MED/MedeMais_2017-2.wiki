@@ -76,13 +76,13 @@
 | **Análise** | O projeto se divide em dois momentos:<br>Release I : onde ao final da release a cobertura deve ser maior ou igual a 30%<br> - [30, 100[ - Completo <br> - [0, 30[ - Incompleto <br>Release II: onde ao final da release a cobertura deve ser maior ou igual a 90%<br> - [90, 100[ - Completo<br> - [0, 90[ - Incompleto |
 | **Providência** | Caso a situação se encontre incompleta o deverá ser feito atividades de refatoração de código para que esse objetivo seja alcançado. No entanto, para o cumprimento desse objetivo é indicado que o código desenvolvido só seja integrado caso o código referente tenha sido testado.   |
 
-Métrica 02 - Complexidade ciclomática (_Cyclomatic Complexity_)
+* Métrica 02 - Complexidade ciclomática (_Cyclomatic Complexity_)
 
 <table>
 <tr><td><b>Métrica</b> </td><td><b>Complexidade ciclomática dos métodos(ACCM)</b></td>
 <tr><td><b>Objetivo de Medição</b></td><td>Melhorar a complexidade do código, o tornando mais manutenível</td>
 <tr><td><b>Descrição</b> </td><td>Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, calculado a partir da representação em grafo das estruturas de controle.</td>
-<tr><td><b>Fórmula</b> </td><td>Dado um grafo de fluxo que representa o método: `CC = E- N+2`<br>Onde, CC é a complexidade ciclomática do método, E é o número de arestas e N é o número de nós do grafo.
+<tr><td><b>Fórmula</b> </td><td>Dado um grafo de fluxo que representa o método: CC = E- N+2 <br>Onde, CC é a complexidade ciclomática do método, E é o número de arestas e N é o número de nós do grafo.
 </td>
 <tr><td><b>Escala</b> </td><td>Racional</td>
 <tr><td><b>Coleta</b> </td><td>Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal)
@@ -121,6 +121,48 @@ Métrica 02 - Complexidade ciclomática (_Cyclomatic Complexity_)
 | **Procedimento** | Submeter código fonte a ferramenta Code Climate |
 | **Análise** | Se MC > 32 - Código Duplicado<br>Se MC <= 32 - Código Não Duplicado |
 | **Providência** | Caso o código esteja duplicado, deve-se refatorar o código fonte seguindo o princípio  _Do not Repeat Yourself_ (DRY). "Todo conhecimento deve ter uma representação única, inequívoca e autêntica dentro de um sistema"[89] |
+
+ * Métrica 04 - Número de métodos de uma classe (_Number of Local Methods_)
+
+| **Métrica** | Número de métodos de uma classe (NLM) |
+| --- | --- |
+| **Objetivo de Medição** | Melhorar a manutenibilidade do código fonte, deixando as classes mais atômicas possível |
+| **Descrição** |Mede o número de métodos de uma determinada classe. Ela indica o potencial reuso da classe [80]. Uma classe não deve ser composta por um número excessivo de métodos, isso aumenta a complexidade do código. |
+| **Fórmula** | O número de métodos de uma classe é feito de forma absoluta, portanto existe apenas uma forma de fazê-lo: contando a quantidade de métodos de uma determinada classe. |
+| **Escala** | Absoluta |
+| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
+| **Análise** |  <ul> <li> [0, 10[ - Excelente </li> <li>[10, 17[ - Bom </li><li> [17, 27[ - Regular</li> <li> [27, ∞[ - Preocupante</li> </ul>|
+| **Providência** | Caso a classe se encontre nas faixas de regular ou preocupante deve-se tentar diminuir a quantidade de métodos da classe em questão, através do princípio da responsabilidade única. Portanto, como a classe apresenta muitas responsabilidades esta deve ser refatorada, por exemplo, com a criação de outras classes.|
+
+ * Métrica 05 - Linhas de código por classe (_Lines Of Code_)
+
+| **Métrica** | Linhas de código por classe (LOC) |
+| --- | --- |
+| **Objetivo de Medição** | Melhorar a manutenibilidade do código fonte, deixando as classes com menos responsabilidades. |
+| **Descrição** |Quando uma classe cresce demais tende a agregar muitas responsabilidades e, inevitavelmente, torna-se mais difícil de entender e, portanto, de manter.  |
+| **Fórmula** | Dada uma classe, a quantidade de linhas de código de um arquivo é feito a partir da contagem de linhas do arquivo. Comentários e linhas em branco são desconsideradas para base de cálculo. |
+| **Escala** | Absoluta |
+| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
+| **Análise** | <ul> <li> [0, 100[ - Excelente </li> <li>[100, 150[ - Bom </li><li> [150, 200[ - Regular</li> <li> [200, ∞[ - Preocupante</li> </ul> |
+| **Providência** | Acima de um limite específico (150), é aconselhável que o refatore em pequenos fragmentos de código que se concentrem em tarefas bem definidas. Essas classes menores não só serão mais fáceis de entender, mas também serão mais fáceis de testar.|
+
+* Métrica 06 - Densidade de comentários (_Comment Density_)
+
+| **Métrica** | Densidade de comentários (CD) |
+| --- | --- |
+| **Objetivo de Medição** | Melhorar a manutenibilidade do código fonte, deixando o código mais legível. |
+| **Descrição** | O código também é um documento do projeto, portanto, deve ser legível. Considerando que a linguagem é de tipagem dinâmica os comentários são muito importantes para o entendimento do mesmo. |
+| **Fórmula** |A densidade de comentários de uma classe é dada pela seguinte fórmula: `CD = QTC/LOC`, Onde QTC é a quantidade  de comentários por classe e o LOC é a quantidade de linhas da classe. A quantidade geral de densidade de linhas de código é feito da seguinte forma: `∑QTC/∑LOC`   |
+| **Escala** |Racional |
+| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
+| **Análise** | <ul> <li> [20, 35[ - Excelente </li> <li>[10, 20[ - Regular </li><li> [0, 10[ - Preocupante (Poucos Comentários)</li> <li> [35, 100] - Preocupante (Muitos Comentários)</li> </ul>  |
+| **Providência** | Caso os a densidade de código esteja em nível preocupante: <ul> <li>Preocupante (Poucos Comentário) - Refatorar o código e definir a aceitação das funcionalidades apenas se o código estiver bem documentado.</li>
+<li>Preocupante (Muitos Comentário) - Refatorar o código e retirar do código comentários desnecessários.</li></ul>
+|
+
 
 REFERÊNCIAS
 
