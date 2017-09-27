@@ -154,20 +154,6 @@
 | **Análise** | <ul> <li>[0, 3[ - Excelente </li> <li>[3, 5[ - Bom </li><li> [5, 7[ - Regular </li> <li> [7, ∞[ - Preocupante</li> </ul>  |
 | **Providência** | Caso a classe se encontre nas faixas de regular ou preocupante deve-se refatorar os métodos responsáveis por essa complexidade, na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão.|
 
- * Métrica 08 - Linhas de código por classe (_Lines Of Code_)
-
-| **Métrica** | Linhas de código por classe (LOC) |
-| --- | --- |
-| **Objetivo de Medição** | Melhorar a manutenibilidade do código fonte, deixando as classes com menos responsabilidades. |
-| **Descrição** |Quando uma classe cresce demais tende a agregar muitas responsabilidades e, inevitavelmente, torna-se mais difícil de entender e, portanto, de manter.  |
-| **Fórmula** | Dada uma classe, a quantidade de linhas de código de um arquivo é feito a partir da contagem de linhas do arquivo. Comentários e linhas em branco são desconsideradas para base de cálculo. |
-| **Escala** | Absoluta |
-| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
-| **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
-| **Análise** | <ul> <li> [0, 100[ - Excelente </li> <li>[100, 150[ - Bom </li><li> [150, 200[ - Regular</li> <li> [200, ∞[ - Preocupante</li> </ul> |
-| **Providência** | Acima de um limite específico (150), é aconselhável que o refatore em pequenos fragmentos de código que se concentrem em tarefas bem definidas. Essas classes menores não só serão mais fáceis de entender, mas também serão mais fáceis de testar.|
-
-
 REFERÊNCIAS
 
 > SARAIVA, A. V. Utilização da abordagem Goal-Question-Metrics (GQM) na elaboração e execução de planos de avaliação de usabilidade de software: Um estudo empírico sobre software agropecuário. 2006. 110 p. Dissertação (Mestrado em Ciência da Computação) – Faculdade de Ciências Exatas e da Natureza, Universidade Metodista de Piracicaba, São Paulo. Páginas 21 - 25.
