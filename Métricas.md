@@ -76,40 +76,7 @@
 | **Análise** | O projeto se divide em dois momentos:<br>Release I : onde ao final da release a cobertura deve ser maior ou igual a 30%<br> - [30, 100[ - Completo <br> - [0, 30[ - Incompleto <br>Release II: onde ao final da release a cobertura deve ser maior ou igual a 90%<br> - [90, 100[ - Completo<br> - [0, 90[ - Incompleto |
 | **Providência** | Caso a situação se encontre incompleta o deverá ser feito atividades de refatoração de código para que esse objetivo seja alcançado. No entanto, para o cumprimento desse objetivo é indicado que o código desenvolvido só seja integrado caso o código referente tenha sido testado.   |
 
-* Métrica 02 - Complexidade ciclomática (_Cyclomatic Complexity_)
-
-<table>
-<tr><td><b>Métrica</b> </td><td><b>Complexidade ciclomática dos métodos(ACCM)</b></td>
-<tr><td><b>Objetivo de Medição</b></td><td>Melhorar a complexidade do código, o tornando mais manutenível</td>
-<tr><td><b>Descrição</b> </td><td>Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, calculado a partir da representação em grafo das estruturas de controle.</td>
-<tr><td><b>Fórmula</b> </td><td>Dado um grafo de fluxo que representa o método: CC = E- N+2 <br>Onde, CC é a complexidade ciclomática do método, E é o número de arestas e N é o número de nós do grafo.
-</td>
-<tr><td><b>Escala</b> </td><td>Racional</td>
-<tr><td><b>Coleta</b> </td><td>Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal)
-</td>
-<tr><td><b>Procedimento</b> </td><td>Submeter código fonte a ferramenta Code Climate</td>
-
-</tr>
-<tr >
-<td><b>Análise</b></td>
-<td >
-<table align="center">
-<tr > <td> Pontuação </td> <td> Classificação </td> <td> Interpretação </td> </tr>
-
-<tr ><td> 1 - 5   </td> <td> A </td> <td> Excelente </td></tr>
-<tr ><td> 6 - 10  </td> <td> B </td> <td> Bom </td></tr>
-<tr ><td> 11 - 20 </td> <td> C </td> <td> Regular </td></tr>
-<tr ><td> 21 - 30 </td> <td> D </td> <td> Ruim </td></tr>
-<tr ><td> 31 - 40 </td> <td> E </td> <td> Muito Ruim </td></tr>
-<tr ><td> 41 - ∞  </td> <td> F </td> <td> Péssimo </td></tr>
-</table>
-</td>
-
-<tr><td><b>Providência</b> </td><td>Caso a classe se encontre nas faixas de regular ou Péssimo deve-se refatorar o método, principalmente na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão.</td>
-</tr>
-</table>
-
- * Métrica 03 - Duplicação de Código
+ * Métrica 02 - Duplicação de Código
 
 | **Métrica** | Duplicação de Código |
 | --- | --- |
@@ -122,7 +89,7 @@
 | **Análise** | Se MC > 32 - Código Duplicado<br>Se MC <= 32 - Código Não Duplicado |
 | **Providência** | Caso o código esteja duplicado, deve-se refatorar o código fonte seguindo o princípio  _Do not Repeat Yourself_ (DRY). "Todo conhecimento deve ter uma representação única, inequívoca e autêntica dentro de um sistema"[89] |
 
- * Métrica 04 - Número de métodos de uma classe (_Number of Local Methods_)
+ * Métrica 03 - Número de métodos de uma classe (_Number of Local Methods_)
 
 | **Métrica** | Número de métodos de uma classe (NLM) |
 | --- | --- |
@@ -135,7 +102,7 @@
 | **Análise** |  <ul> <li> [0, 10[ - Excelente </li> <li>[10, 17[ - Bom </li><li> [17, 27[ - Regular</li> <li> [27, ∞[ - Preocupante</li> </ul>|
 | **Providência** | Caso a classe se encontre nas faixas de regular ou preocupante deve-se tentar diminuir a quantidade de métodos da classe em questão, através do princípio da responsabilidade única. Portanto, como a classe apresenta muitas responsabilidades esta deve ser refatorada, por exemplo, com a criação de outras classes.|
 
- * Métrica 05 - Linhas de código por classe (_Lines Of Code_)
+ * Métrica 04 - Linhas de código por classe (_Lines Of Code_)
 
 | **Métrica** | Linhas de código por classe (LOC) |
 | --- | --- |
@@ -148,7 +115,7 @@
 | **Análise** | <ul> <li> [0, 100[ - Excelente </li> <li>[100, 150[ - Bom </li><li> [150, 200[ - Regular</li> <li> [200, ∞[ - Preocupante</li> </ul> |
 | **Providência** | Acima de um limite específico (150), é aconselhável que o refatore em pequenos fragmentos de código que se concentrem em tarefas bem definidas. Essas classes menores não só serão mais fáceis de entender, mas também serão mais fáceis de testar.|
 
-* Métrica 06 - Densidade de comentários (_Comment Density_)
+* Métrica 05 - Densidade de comentários (_Comment Density_)
 
 | **Métrica** | Densidade de comentários (CD) |
 | --- | --- |
@@ -161,6 +128,31 @@
 | **Análise** | <ul> <li> [20, 35[ - Excelente </li> <li>[10, 20[ - Regular </li><li> [0, 10[ - Preocupante (Poucos Comentários)</li> <li> [35, 100] - Preocupante (Muitos Comentários)</li> </ul>  |
 | **Providência** | Caso os a densidade de código esteja em nível preocupante: <ul> <li>Preocupante (Poucos Comentários) - Refatorar o código e definir a aceitação das funcionalidades apenas se o código estiver bem documentado.</li> <li>Preocupante (Muitos Comentários) - Refatorar o código e retirar do código comentários desnecessários.</li></ul>|
 
+* Métrica 06 - Média de linhas de código por método (_Average Method Lines Of Code_)
+
+| **Métrica** | Média de linhas de código por método (AMLOC) |
+| --- | --- |
+| **Objetivo de Medição** | Melhorar a manutenibilidade do código fonte, deixando os métodos o mais atômicos possível. |
+| **Descrição** | Mede a quantidade de linhas de código por método, indica se o código está bem distribuído em métodos É preferível ter muitas operações pequenas e de fácil entendimento (métodos mais atômicos e entendíveis) que poucas operações grandes e complexas (métodos mais complexos e densos). |
+| **Fórmula** |  Dada uma classe, é calculado o AMLOC dessa classe da seguinte forma:                                 `(1/n)∑LOC(métodoi)`, onde n é a quantidade de métodos da classe, LOC é quantidade de linhas do método em questão.|
+| **Escala** |Racional |
+| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
+| **Análise** | <ul> <li> [0, 8[ - Excelente </li> <li>[8, 19[ - Bom </li><li> [19, 37[ - Regular</li> <li> [37, ∞[ - Preocupante</li> </ul>  |
+| **Providência** | Caso seja indicado um número de linhas de um método seja considerado regular ou acima deste , o mesmo deverá ser dividido em N funções atómicas para que o mesmo alcance o nível Excelente ou Bom.|
+
+* Métrica 07- Média da complexidade ciclomática dos métodos (_Average McCabe’s Cyclomatic Complexity_)
+
+| **Métrica** | Média da complexidade ciclomática dos métodos(AMCC) |
+| --- | --- |
+| **Objetivo de Medição** |Melhorar a complexidade do código, o tornando mais manutenível.  |
+| **Descrição** | Complexidade ciclomática é o número de caminhos independentes que um software pode seguir em sua execução, calculado a partir da representação em grafo das estruturas de controle. O ACCM é dado pela média da complexidade ciclomática dos métodos de uma classe. |
+| **Fórmula** |  Dado um grafo de fluxo que representa o método: `MCC = E- N+2`. Onde, MCC é a complexidade ciclomática do método, E é o número de arestas e N é o número de nós do grafo G. Diante disso, a média da complexidade ciclomática dos métodos de uma classe é dada por:  `ACCM = (1/n) ∑CC(Métodoi)`. Onde n é quantidade de métodos da classe e i representa cada um dos métodos.|
+| **Escala** |Racional |
+| **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
+| **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
+| **Análise** | <ul> <li>[0, 3[ - Excelente </li> <li>[3, 5[ - Bom </li><li> [5, 7[ - Regular </li> <li> [7, ∞[ - Preocupante</li> </ul>  |
+| **Providência** | Caso a classe se encontre nas faixas de regular ou preocupante deve-se refatorar os métodos responsáveis por essa complexidade, na tentativa de o dividir em outros métodos, dando menos responsabilidade e evitando o uso de grandes estruturas de decisão.|
 
 REFERÊNCIAS
 
@@ -171,3 +163,5 @@ REFERÊNCIAS
 > [https://msdn.microsoft.com/pt-br/library/ff731588.aspx](https://msdn.microsoft.com/pt-br/library/ff731588.aspx)
 
 > [https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
+
+> [79] http://www.teses.usp.br/teses/disponiveis/45/45134/tde-25092013-142158/pt-br.php
