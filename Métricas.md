@@ -35,9 +35,9 @@
 | **Análise** | O _velocity_ é apenas calculado no término da primeira _sprint,_ dessa forma, o _velocity_ inicial é a pontuação da primeira _sprint._ A partir da primeira iteração é esperado que a equipe mantenha ou aumente o _velocity._ Planejando a _sprint_ considerando o histórico do que já foi feito.<br> **Observações** :<br> Um ponto de função é representado por [A definir com a equipe]A pontuação das histórias é dada pela sequência de fibonacci (1, 2, 3, 5, 8, 13, 21, ...), esta pontuação é estimada utilizando o _planning poker_. |
 | **Providência** | Diminuições abruptas do _velocity_ (-10) são consideradas erros no planejamento da _sprint_ ou erro na pontuação das histórias de usuário. Portanto, um planejamento mais adequado das _sprints_ e a tentativa de maior precisão na pontuação das histórias. |
 
-* Métrica 03 _-_ Quadro de conhecimentos
+* Métrica 03 _-_ Nível de conhecimento
 
-| **Métrica** | Quadro de conhecimentos |
+| **Métrica** | Nível de conhecimento |
 | --- | --- |
 | **Objetivo de Medição** | Melhorar o rendimento individual de cada membro da equipe. |
 | **Descrição** | Este quadro é utilizado para poder verificar o conhecimento da equipe. |
@@ -125,7 +125,7 @@
 | **Escala** |Racional |
 | **Coleta** | Responsável: Ronyell Henrique <br>Periodicidade ou Evento: A cada iteração (Semanal ou Quinzenal) |
 | **Procedimento** | Submeter código fonte a ferramenta Sonar/SourceMeter |
-| **Análise** | <ul> <li> [20, 35[ - Excelente </li> <li>[10, 20[ - Regular </li><li> [0, 10[ - Preocupante (Poucos Comentários)</li> <li> [35, 100] - Preocupante (Muitos Comentários)</li> </ul>  |
+| **Análise** | <ul> <li> >= 20 - Excelente </li> <li>[10, 20[ - Regular </li><li> [0, 10[ - Preocupante (Poucos Comentários)</li></ul>  |
 | **Providência** | Caso os a densidade de código esteja em nível preocupante: <ul> <li>Preocupante (Poucos Comentários) - Refatorar o código e definir a aceitação das funcionalidades apenas se o código estiver bem documentado.</li> <li>Preocupante (Muitos Comentários) - Refatorar o código e retirar do código comentários desnecessários.</li></ul>|
 
 * Métrica 06 - Média de linhas de código por método (_Average Method Lines Of Code_)
